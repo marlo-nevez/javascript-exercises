@@ -1,35 +1,35 @@
-# JavaScript Exercises
+# Exercícios de JavaScript
 
-These JavaScript exercises are intended to complement the JavaScript content on [The Odin Project](https://www.theodinproject.com/) (TOP). They should only be done when instructed during the course of the curriculum.
-
-> [!IMPORTANT]
-> We encourage you to practice your git skills by committing your changes and pushing them to your own fork.  However, please **DO NOT** open a Pull Request to have your solutions merged into this repo or to show your solution.  If we were to merge your changes the exercises would no longer be available as intended for new learners, and opening a PR only causes additional work for us, as we have to close it without merging.
-
-## Contributing
-
-If you have a suggestion to improve an exercise, an idea for a new exercise, or notice an issue with an exercise, please feel free to open an issue after thoroughly reading our [contributing guide](https://github.com/TheOdinProject/javascript-exercises/blob/main/CONTRIBUTING.md).
-
-## How To Use These Exercises
-
-1. Fork and clone this repository. To learn how to fork a repository, see the GitHub documentation on [how to fork a repo](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo#forking-a-repository).
-   - Copies of repositories on your machine are called clones. If you need help cloning to your local environment you can learn how from the GitHub documentation on [cloning a repository](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository-from-github/cloning-a-repository).
-1. **npm installation:** You should have installed npm already in our [Installing Node.js](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/installing-node-js) lesson. Just in case you need to check, type `npm --version` in your terminal. If you get back `Command 'npm' not found, but can be installed with:`, **do not follow the instructions in the terminal** to install with `apt-get` as this causes permission issues. Instead, **go back to the installation lesson** and install Node with NVM by following the instructions there.
-1. **Jest installation:** After cloning this repository to your local machine and installing npm, go **into** the newly created directory (`cd javascript-exercises`) and run `npm install`. This will install Jest and set up the testing platform based on our preconfigured settings. (Note: if you get warnings that packages are out of date or contain vulnerabilities, you can safely ignore them for these exercises.)
-1. Each exercise includes the following:
-   - A markdown file with a description of the task, an empty (or mostly empty) JavaScript file, and a set of tests.
-   - A `solutions` directory that contains an example solution and the same test file with all of the tests unskipped.
-
-   To complete an exercise, you will need to go to the exercise directory with `cd <path to file>` in the terminal and run `npm test exerciseName.spec.js`. For example, to go to the first Foundations exercise "helloWorld", you need to `cd foundations/data_types_and_conditionals/01_helloWorld` then run `npm test helloWorld.spec.js`. This should run the test file and show you the output. When you run a test for the first time, it will fail. This is by design! You must open the exercise file and write the code needed to get the test to pass.
-1. Some of the exercises have test conditions defined in their spec file as `test.skip` instead of `test`. This is intentional. Once all `test` cases pass, you will change the next `test.skip` to `test` and test your code again. You will do this until all conditions are satisfied. **All tests must pass at the same time**, and you should not have any instances of `test.skip` in the spec file when you are finished with an exercise.
-1. Once you successfully finish an exercise, check the `solutions` directory within each exercise.
-   - You should not be checking the solution for an exercise until you finish it!
-   - If your solution differs from TOP's solution (and still passes the exercise's requirements), that is completely fine. The provided solution is only an example and there are always multiple approaches. Feel free to ask in our Discord if there are parts of the example solution you do not understand.
+Esses exercícios de JavaScript foram criados para complementar o conteúdo de JavaScript do [The Odin Project](https://www.theodinproject.com/) (TOP). Eles só devem ser feitos quando forem indicados durante o curso do currículo.
 
 > [!IMPORTANT]
-> Do not submit your solutions to this repo, as any PRs that do so will be closed without merging.
+> Incentivamos você a praticar suas habilidades com Git fazendo commits das alterações e enviando-as para seu próprio fork. Porém, **NÃO** abra um Pull Request para enviar suas soluções e fazê-las serem mescladas neste repositório ou para mostrar sua solução. Se mesclássemos suas alterações, os exercícios deixariam de estar disponíveis da maneira pretendida para novos estudantes, além de uma solicitação de PR gerar trabalho adicional para nós, pois precisaríamos fechá-la sem realizar o merge.
 
-The first exercise, `helloWorld`, will walk you through the process in-depth.
+## Contribuindo
 
-## Debugging
+Se você tiver uma sugestão para melhorar um exercício, uma ideia para um novo exercício ou encontrar um problema em algum exercício, sinta-se à vontade para abrir uma issue após ler atentamente nosso [guia de contribuição](https://github.com/TheOdinProject/javascript-exercises/blob/main/CONTRIBUTING.md).
 
-To debug functions, you can run the tests in the Visual Studio Code debugger terminal. You can open this by clicking the "Run and Debug" icon on the left or pressing <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>D</kbd>, then clicking JavaScript Debug Terminal. You will be able to set breakpoints as you would in the Chrome DevTools debugger. You can run `npm test exerciseName.spec.js` to then execute your code up until your breakpoint and step through your code as necessary. **NOTE**: To take advantage of the debugger, you **MUST** run the script in the debugger terminal, not the bash or zsh terminal.
+## Como usar estes exercícios
+
+1. Faça um fork e clone este repositório. Para aprender como criar um fork de um repositório, consulte a documentação do GitHub sobre [como fazer um fork de um repositório](https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo#forking-a-repository).
+   - Cópias de repositórios em sua máquina são chamadas de clones. Se precisar de ajuda para clonar o repositório no ambiente local, consulte a documentação do GitHub sobre [como clonar um repositório](https://docs.github.com/pt/repositories/creating-and-managing-repositories/cloning-a-repository).
+1. **Instalação do npm:** Você já deve ter instalado o npm na lição [Installing Node.js](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/installing-node-js). Caso queira verificar, digite `npm --version` no terminal. Se aparecer `Command 'npm' not found, but can be installed with:`, **não siga as instruções do terminal** para instalar com `apt-get`, pois isso causa problemas de permissão. Em vez disso, **volte à lição de instalação** e instale o Node com o NVM seguindo as instruções fornecidas lá.
+1. **Instalação do Jest:** Depois de clonar este repositório em sua máquina local e instalar o npm, **entre** no diretório recém-criado (`cd javascript-exercises`) e execute `npm install`. Isso instalará o Jest e configurará a plataforma de testes com base em nossas configurações predefinidas. (Observação: se aparecerem avisos de que pacotes estão desatualizados ou apresentam vulnerabilidades, você poderá ignorá-los com segurança nestes exercícios.)
+1. Cada exercício inclui o seguinte:
+   - Um arquivo Markdown com a descrição da tarefa, um arquivo JavaScript vazio (ou quase vazio) e um conjunto de testes.
+   - Um diretório `solutions` que contém uma solução de exemplo e o mesmo arquivo de testes com todos os testes habilitados.
+
+   Para concluir um exercício, você precisará acessar o diretório dele com `cd <caminho até o arquivo>` no terminal e executar `npm test exerciseName.spec.js`. Por exemplo, para acessar o primeiro exercício de Foundations, "helloWorld", execute `cd foundations/data_types_and_conditionals/01_helloWorld` e depois `npm test helloWorld.spec.js`. Isso executará o arquivo de testes e mostrará o resultado. Quando você executar um teste pela primeira vez, ele falhará. Isso é proposital! Você deve abrir o arquivo do exercício e escrever o código necessário para fazer o teste passar.
+1. Alguns exercícios têm condições de teste definidas no arquivo spec como `test.skip` em vez de `test`. Isso é intencional. Quando todos os casos `test` estiverem passando, altere o próximo `test.skip` para `test` e teste seu código novamente. Repita esse processo até que todas as condições sejam atendidas. **Todos os testes devem passar ao mesmo tempo**, e não deve haver nenhuma ocorrência de `test.skip` no arquivo spec quando você terminar um exercício.
+1. Depois de concluir um exercício com sucesso, consulte o diretório `solutions` dentro de cada exercício.
+   - Não consulte a solução de um exercício antes de concluí-lo!
+   - Se sua solução diferir da solução do TOP (mas ainda atender aos requisitos do exercício), isso é totalmente válido. A solução fornecida é apenas um exemplo e sempre existem várias abordagens possíveis. Sinta-se à vontade para perguntar no nosso Discord caso não entenda alguma parte da solução de exemplo.
+
+> [!IMPORTANT]
+> Não envie suas soluções para este repositório, pois qualquer PR nesse sentido será fechado sem ser mesclado.
+
+O primeiro exercício, `helloWorld`, explicará todo o processo detalhadamente.
+
+## Depuração
+
+Para depurar funções, você pode executar os testes no terminal do depurador do Visual Studio Code. Abra-o clicando no ícone "Run and Debug" à esquerda ou pressionando <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>D</kbd> e, em seguida, clicando em JavaScript Debug Terminal. Você poderá definir pontos de interrupção da mesma forma que faria no depurador do Chrome DevTools. Execute `npm test exerciseName.spec.js` para executar seu código até o ponto de interrupção e avançar pelo código conforme necessário. **OBSERVAÇÃO**: Para usar o depurador, você **DEVE** executar o script no terminal do depurador, não em um terminal bash ou zsh.
