@@ -1,11 +1,11 @@
-# Exercise 02 - Reverse a String
+# Exercício 02 - Inverter uma string
 
-Pretty simple, write a function called `reverseString` that returns its input, reversed!
+Bem simples: escreva uma função chamada `reverseString` que receba uma entrada e a retorne invertida!
 
 ```javascript
-reverseString('hello there') // returns 'ereht olleh'
+reverseString('hello there') // retorna 'ereht olleh'
 ```
 
-## Hints
+## Dicas
 
-Strings in JavaScript are immutable and, therefore, cannot be reversed directly in place. While there is no built-in method for this, several alternative approaches can be used, drawing on the concepts you've been introduced to in the lessons.
+As strings em JavaScript são imutáveis e, portanto, não podem ser invertidas diretamente no próprio conteúdo. Embora não exista um método integrado para isso, você pode usar várias abordagens alternativas, aplicando os conceitos apresentados nas lições.

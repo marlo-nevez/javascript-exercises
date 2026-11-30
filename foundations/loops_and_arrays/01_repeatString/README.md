@@ -1,18 +1,18 @@
-# Exercise 01 - repeatString
+# Exercício 01 - repeatString
 
-Write a function that simply repeats the string a given number of times:
+Escreva uma função que simplesmente repita uma string um número determinado de vezes:
 
 ```javascript
-repeatString('hey', 3) // returns 'heyheyhey'
+repeatString('hey', 3) // retorna 'heyheyhey'
 ```
 
-This function will take two arguments, `string` and `num`. If `num` is a negative number, return the string `'ERROR'` instead.
+Esta função receberá dois argumentos, `string` e `num`. Se `num` for um número negativo, retorne a string `'ERROR'`.
 
-Use loops to implement `repeatString` rather than using the builtin `String.prototype.repeat` which has the same behaviour.
+Use loops para implementar `repeatString`, em vez de usar o método integrado `String.prototype.repeat`, que possui o mesmo comportamento.
 
-*Note:* The exercises after this one will not have arguments provided as this one does - you will need to provide them yourself from now on. So read each exercise's README carefully to see what kinds of arguments will be expected.
+*Observação:* Os exercícios seguintes não fornecerão os argumentos como este faz — a partir de agora, você precisará fornecê-los. Portanto, leia atentamente o README de cada exercício para saber quais tipos de argumentos serão esperados.
 
-## Hints
+## Dicas
 
-- What inputs does the function need to achieve its goal?
-- How can you iteratively build up the final string, using one of the inputs to control the repetition?
+- Quais entradas a função precisa para alcançar seu objetivo?
+- Como você pode construir a string final iterativamente, usando uma das entradas para controlar a repetição?

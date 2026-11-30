@@ -1,18 +1,18 @@
-# Exercise 03 - removeFromArray
+# Exercício 03 - removeFromArray
 
-Implement a function that takes an array and some other arguments then removes the other arguments from that array, and returns the resulting array:
+Implemente uma função que receba um array e alguns outros argumentos, remova esses argumentos do array e retorne o array resultante:
 
 ```javascript
-removeFromArray([1, 2, 3, 4], 3); // should remove 3 and return [1,2,4]
+removeFromArray([1, 2, 3, 4], 3); // deve remover 3 e retornar [1,2,4]
 ```
 
-See if you can make use of some built-in array methods in this exercise.
+Tente usar alguns dos métodos de array integrados do JavaScript neste exercício.
 
-## Hints
+## Dicas
 
-The first test on this one is fairly easy, but there are a few things to think about (or google) here for the later tests:
+O primeiro teste é relativamente fácil, mas há algumas coisas para considerar (ou pesquisar) nos testes seguintes:
 
-- You can manipulate the original array you pass into the function call or create a new array that is returned as the result, but the function should return the resulting array regardless of the approach.
-- How to remove a single element from an array
-- How to deal with multiple optional arguments in a JavaScript function
-- For more information, check out MDN's page on [function arguments](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments) - scroll down to the bit about `Array.from` or the spread operator. You can also check out MDN's page on [rest parameters](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters).
+- Você pode modificar o array original recebido pela função ou criar um novo array para retornar como resultado. Independentemente da abordagem, a função deve retornar o array resultante.
+- Como remover um único elemento de um array.
+- Como lidar com vários argumentos opcionais em uma função JavaScript.
+- Para mais informações, consulte a página da MDN sobre [argumentos de funções](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments) — vá até a parte sobre `Array.from` ou o operador spread. Você também pode consultar a página da MDN sobre [parâmetros rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters).
